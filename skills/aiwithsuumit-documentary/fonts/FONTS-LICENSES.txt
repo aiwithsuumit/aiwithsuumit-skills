@@ -1,0 +1,6 @@
+Bundled fonts (all free to use, share and embed in videos):
+- Playfair Display (regular + italic): SIL Open Font License 1.1 (see OFL.txt). Copyright The Playfair Project Authors.
+- Montserrat: SIL Open Font License 1.1. Copyright The Montserrat Project Authors.
+- Oswald: SIL Open Font License 1.1. Copyright The Oswald Project Authors.
+- Special Elite: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0). Copyright Astigmatic.
+Source: github.com/google/fonts
