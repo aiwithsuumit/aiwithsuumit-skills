@@ -44,3 +44,6 @@ Free and open source (MIT): use the skills for your own videos, including on mon
 Fonts are open-licence; maps use public-domain Natural Earth data. Example photo credits are in each skill's `examples` folder.
 
 Made with ❤️ by **AI with Suumit**.
+
+---
+<sub>Folder guide: `skills/` has each skill's files, `downloads/` has the ready-to-upload zip of each skill.</sub>
